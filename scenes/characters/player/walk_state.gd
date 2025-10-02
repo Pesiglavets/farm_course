@@ -35,6 +35,5 @@ func _on_next_transitions() -> void:
 func _on_enter() -> void:
 	pass
 
-
 func _on_exit() -> void:
 	animated_sprite_2d.stop()
